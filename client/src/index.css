@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply m-0 bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-lg shadow-md transition-all duration-300 hover:shadow-lg;
+  }
+  
+  .card-highlight {
+    @apply border-2 border-secondary-main shadow-lg;
+  }
+  
+  .dashboard-card {
+    @apply p-6 h-full flex flex-col justify-between animate-fade-in;
+  }
+  
+  .section-title {
+    @apply text-2xl font-bold mb-4 text-gray-800;
+  }
+  
+  .stat-value {
+    @apply text-4xl font-bold text-primary-main;
+  }
+  
+  .stat-label {
+    @apply text-sm text-gray-600 uppercase tracking-wide;
+  }
+  
+  .nav-link {
+    @apply px-4 py-2 rounded-md transition-colors duration-200 hover:bg-primary-light/10;
+  }
+  
+  .nav-link-active {
+    @apply bg-primary-light/20 font-bold;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-main text-white px-4 py-2 rounded-md hover:bg-primary-dark transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary-main text-white px-4 py-2 rounded-md hover:bg-secondary-dark transition-colors duration-200;
+  }
+  
+  .btn-outline {
+    @apply border border-primary-main text-primary-main px-4 py-2 rounded-md hover:bg-primary-light/10 transition-colors duration-200;
+  }
+  
+  .chip {
+    @apply px-2 py-1 rounded-full text-xs font-medium bg-primary-light/20 text-primary-dark;
+  }
+  
+  .table-header {
+    @apply bg-gray-100 font-semibold text-gray-700;
+  }
+  
+  .table-row {
+    @apply hover:bg-gray-50 transition-colors duration-200;
+  }
+  
+  .table-row-highlight {
+    @apply bg-green-50;
+  }
+  
+  .avatar {
+    @apply rounded-full bg-primary-main text-white flex items-center justify-center font-bold;
+  }
+  
+  .divider {
+    @apply h-px bg-gray-200 my-4;
+  }
+  
+  .badge {
+    @apply absolute -top-2 -right-2 bg-secondary-main text-white rounded-full w-8 h-8 flex items-center justify-center font-bold shadow-md;
+  }
+  
+  /* Fix circular dependency by using the animation directly instead of @apply */
+  .custom-slide-in {
+    animation: slideIn 0.5s ease-in-out;
+  }
+  
+  .custom-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}
